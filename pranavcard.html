@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pranav Bhavsar — Developer Dossier</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --paper: #f7f4ed;
+      --canvas: #ede8de;
+      --ink: #293d30;
+      --muted: #677166;
+      --accent: #a05e42;
+      --line: #cfc8bb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 50px 20px;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .dossier {
+      width: 100%;
+      max-width: 760px;
+      padding: 44px 52px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: 10px 12px 0 #dcd5c8;
+    }
+
+    .topline,
+    .section-heading,
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .topline {
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.7px;
+      font-weight: 600;
+    }
+
+    .accent {
+      color: var(--accent);
+    }
+
+    .intro {
+      padding: 43px 0 30px;
+    }
+
+    h1 {
+      font-family: "DM Serif Display", Georgia, serif;
+      font-size: clamp(52px, 11vw, 92px);
+      font-weight: 400;
+      line-height: 0.98;
+      letter-spacing: -3px;
+      margin: 20px 0;
+    }
+
+    h1 em {
+      display: block;
+      font-weight: 400;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0;
+    }
+
+    .statement {
+      background: var(--ink);
+      color: #f7efdf;
+      padding: 24px 28px;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    section {
+      margin-top: 38px;
+    }
+
+    .section-heading {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 12px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin: 0;
+    }
+
+    .detail {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px 12px;
+    }
+
+    .skills span {
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .work-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+      padding: 18px 0;
+    }
+
+    .work-item h3 {
+      font-family: "DM Serif Display", Georgia, serif;
+      font-size: 24px;
+      font-weight: 400;
+      margin: 0 0 5px;
+    }
+
+    .work-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .arrow {
+      color: var(--accent);
+      font-size: 25px;
+    }
+
+    .interests {
+      line-height: 1.9;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .footer {
+      border-top: 1px solid var(--line);
+      margin-top: 40px;
+      padding-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      border-bottom: 1px solid currentColor;
+    }
+
+    .footer a:hover {
+      color: var(--ink);
+    }
+
+    @media (max-width: 560px) {
+      body {
+        padding: 15px;
+      }
+
+      .dossier {
+        padding: 26px 22px;
+        box-shadow: 5px 6px 0 #dcd5c8;
+      }
+
+      .intro {
+        padding: 30px 0 24px;
+      }
+
+      h1 {
+        letter-spacing: -2px;
+      }
+
+      .statement {
+        font-size: 15px;
+        padding: 20px;
+      }
+
+      .skills {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .work-item h3 {
+        font-size: 21px;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .footer a {
+        transition: color 0.2s ease;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="dossier">
+
+    <header class="topline">
+      <span class="eyebrow">Pranav Bhavsar / Personal Profile</span>
+      <span class="eyebrow accent">Est. 2026</span>
+    </header>
+
+    <div class="intro">
+      <span class="eyebrow accent">01 / Introduction</span>
+      <h1>Pranav <em>Bhavsar.</em></h1>
+      <p class="tagline">Developer in progress. Always curious.</p>
+    </div>
+
+    <div class="statement">
+      I build things to understand how they work.
+      From web applications to automation tools,
+      I'm exploring the space where useful ideas
+      become real software.
+    </div>
+
+    <section>
+      <div class="section-heading">
+        <h2>02 / Technical Toolkit</h2>
+        <span class="detail">Jalgaon, India</span>
+      </div>
+
+      <div class="skills">
+        <span>HTML / CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>PHP</span>
+        <span>MySQL</span>
+        <span>FastAPI</span>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <h2>03 / Selected Work</h2>
+        <span class="detail">Personal Projects</span>
+      </div>
+
+      <div class="work-item">
+        <div>
+          <h3>AI Video Clipper</h3>
+          <p>Python · FastAPI · Video Automation</p>
+        </div>
+        <span class="arrow" aria-hidden="true"></span>
+          <a href="https://github.com/pranavnbhavsar/ai-clipperr"
+         target="_blank"
+         rel="noopener noreferrer">
+        REPO-LINK↗
+      </a>
+       
+      </div>
+
+      <div class="work-item">
+        <div>
+          <h3>Resume Builder</h3>
+          <p>PHP · MySQL · Web Development</p>
+        </div>
+        <span class="arrow" aria-hidden="true"></span>
+          <a href="https://github.com/pranavnbhavsar/resumebuilder-"
+         target="_blank"
+         rel="noopener noreferrer">
+        REPO-LINK↗
+      </a>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <h2>04 / Beyond Coding</h2>
+        <span class="detail">Interests</span>
+      </div>
+
+      <p class="interests">
+        Artificial intelligence, web development,
+        creative automation, and content creation.
+        I enjoy experimenting with technology and
+        turning ideas into working projects.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <span class="eyebrow">MCA Student · 2025–2027</span>
+      <a href="https://www.linkedin.com/in/pranav-bhavsar-82063222b/"
+         target="_blank"
+         rel="noopener noreferrer">
+        Let's connect ↗
+      </a>
+    </footer>
+
+  </main>
+</body>
+</html>
